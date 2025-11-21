@@ -53,7 +53,7 @@ function registerUser() {
 
     // SUCCESS
     alert("Registration Successful🎉!");
-    window.location.href = "../home/index.html";
+    window.location.href = "../index.html";
 }
 
 function showError(id, message) {
@@ -100,5 +100,5 @@ function registerUser() {
     alert("Registration Successful🎉!");
 
     // Redirect
-    window.location.href = "../home/index.html";
+    window.location.href = "../index.html";
 }

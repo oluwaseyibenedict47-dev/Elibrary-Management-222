@@ -22,10 +22,10 @@ function loginUser() {
     alert("Login Successful🎉!");
     // After validating user login
     localStorage.setItem("loggedIn", "true");
-    window.location.href = "../home/index.html";
+    window.location.href = "../index.html";
 
     // Redirect to home page
-    window.location.href = "../home/index.html";
+    window.location.href = "../index.html";
 }
 
 function loginUser() {
@@ -42,7 +42,7 @@ function loginUser() {
     if (email === storedUser.email && password === storedUser.password) {
         alert("Login Successful!");
 
-        window.location.href = "../home/index.html";
+        window.location.href = "../index.html";
     } else {
         alert("Email or Password is incorrect!");
     }
