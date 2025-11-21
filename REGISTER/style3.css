@@ -1,0 +1,44 @@
+body{
+    background-color: #fad263;
+}
+
+.register{
+   display: flex;
+    padding-left: 10%;
+    padding-top: 5%;
+}
+
+.first{
+background-color:  #fdbe10;
+padding-top: 50px;
+padding-left: 50px;
+padding-right: 50px;
+padding-bottom: 50px;
+}
+
+.second{
+    padding: 20px;
+    background-color: beige;
+}
+
+.form .darn{
+    width: 350px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+.form button{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color:  navy;
+}
+
+.second a{
+text-decoration: none;
+}
+
+.second a:hover{
+color: red;
+}

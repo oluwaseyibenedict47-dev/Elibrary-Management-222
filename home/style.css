@@ -1,0 +1,145 @@
+/* navbar starts here */
+.button{
+    display: flex;
+    margin-right: 20px;
+    gap: 10px;
+}
+
+.button button{
+border: none;
+border-radius: 5px;
+background-color:  darkblue;
+}
+
+.button button:hover{
+    background-color: blue;
+}
+
+.button a{
+    text-decoration: none;
+    color:  white;
+    font-weight: bold;
+}
+
+.header{
+    position: fixed;
+    width: 100%;
+}
+/* navbar ends here */
+
+/* section1 starts */
+.section1{
+    background-image: url(../images/yellowback.avif);
+    display: flex;
+    padding-left: 10%;
+    gap: 20px;
+}
+
+.hero-section{
+margin-top: 200px;
+}
+
+.hero-section p{
+    font-weight: bolder;
+}
+
+.hero-section button{
+border: none;
+padding: 10px;
+border-radius: 5px;
+}
+
+.hero-section a{
+    text-decoration: none;
+    color: white;
+}
+/* section1 ends */
+
+/* section5 starts */
+.section5{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 1%;
+}
+
+.carousel-img {
+  height: 800px;        
+  object-fit: cover;     
+  border-radius: 15px;   
+}
+/* section5 ends */
+
+/* section6 */
+.trending-container {
+  overflow: hidden;
+  width: 100%;
+  background: #f8f9fa;
+  padding: 15px 0;
+  padding-bottom: 20px;
+}
+
+.trending-slider {
+  display: flex;
+  gap: 20px;
+  animation: scroll 20s linear infinite;
+}
+
+.trend-book {
+  min-width: 150px;
+  text-align: center;
+}
+
+.trend-book img {
+  width: 150px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+/* section6 */
+
+/* DEFAULT LIGHT MODE — No need to style */
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+
+/* Make cards dark */
+.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+/* Make form dark */
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #1e1e1e;
+  color: white;
+  border-color: #555;
+}
+
+/* Navbar dark */
+.dark-mode .navbar {
+  background-color: #1a1a1a !important;
+}
+
+/* Buttons adjust */
+.dark-mode .btn {
+  border-color: #fff;
+}
+
+/* Carousel captions */
+.dark-mode .carousel-caption {
+  color: white;
+}
+
+@media only screen and(max-width:575px){
+  .section1
+}
